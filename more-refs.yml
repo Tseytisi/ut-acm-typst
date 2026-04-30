@@ -1,0 +1,92 @@
+zygos:
+    type: Article
+    author:
+        - Prekas, George
+        - Kogias, Marios
+        - Bugnion, Edouard
+    title:
+        value: "ZygOS: Achieving Low Tail Latency for Microsecond-Scale Networked Tasks"
+        verbatim: true
+    date: 2017
+    page-range: 325-341
+    serial-number:
+        doi: 10.1145/3132747.3132780
+    parent:
+        - type: Proceedings
+          title: Proceedings of the 26th Symposium on Operating Systems Principles
+          publisher: Association for Computing Machinery
+          location: New York, NY, USA
+          serial-number: { isbn: "978-1450350853" }
+
+wwdc-network:
+    type: Article
+    author:  ["Mehta, Jiten", "Kinnear, Eric"]
+    title: Boost Performance and Security with Modern Networking
+    date: 2020-06-26
+    parent:
+        - type: Conference
+          title:
+              value: "{World Wide Developer Conference 2020}"
+              short: WWDC 2020
+          organization: Apple Inc.
+          location: Mountain View, CA
+        - type: Video
+          runtime: "00:13:42"
+          url: { value: https://developer.apple.com/videos/play/wwdc2020/10111/, date: 2020-09-17 }
+
+omarova-libra:
+    type: Article
+    author: ["Omarova, Saule", "Steele, Graham"]
+    title:
+        value: There’s a Lot We Still Don’t Know About Libra
+        sentence-case: There’s a lot we still don’t know about Libra
+    date: 2019-11-04
+    url: https://www.nytimes.com/2019/11/04/opinion/facebook-libra-cryptocurrency.html
+    parent:
+        type: Newspaper
+        title:
+            value: The New York Times
+            verbatim: true
+        location: "New York, NY, USA"
+
+donne:
+    type: Book
+    title: The "Anniversaries" and the "Epicedes and Obsequies"
+    author: Donne, John
+    editor: ["Stringer, Gary A.", "Pebworth, Ted-Larry"]
+    location: Bloomington
+    volume: 6
+    publisher: Indiana University Press
+    date: 1995
+    parent:
+        type: Book
+        title: The Variorum Edition of the Poetry of John Donne
+        editor: Stringer, Gary A.
+
+swedish:
+    type: Article
+    editor: Brown, George C.
+    title:
+        value: "A Swedish Traveller in Early Wisconsin: The Observations of Fredrika Bremer"
+        short: Swedish Traveller
+    volume: 1-2
+    parent:
+        type: Periodical
+        title: Wisconsin Magazine of History
+        volume: 61-62
+        date: 1978
+        edition: 2
+
+harry:
+    type: Chapter
+    page-range: 135-139
+    serial-number: 3
+    parent:
+        title: Harry Potter and the Order of the Phoenix
+        author: Rowling, J. K.
+        volume: 5
+        volume-total: 7
+        serial-number: { isbn: 978-0747551003 }
+        page-total: 768
+        date: ~2003-06-21
+
